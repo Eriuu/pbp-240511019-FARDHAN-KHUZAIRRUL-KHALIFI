@@ -1,0 +1,258 @@
+/* Pengaturan Dasar & Kertas Koran */
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #f2efe9; /* Warna kertas koran kusam */
+    color: #111111;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+/* Kepala Koran / Masthead */
+.masthead {
+    text-align: center;
+    border-bottom: 4px double #000;
+    border-top: 3px solid #000;
+    padding: 15px 0;
+    margin-bottom: 12px;
+}
+
+.newspaper-info-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.newspaper-title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 46px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 5px 0;
+    font-weight: 900;
+}
+
+.newspaper-tagline {
+    font-style: italic;
+    font-size: 13px;
+    margin: 0 0 10px 0;
+}
+
+.newspaper-info-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    border-top: 1px solid #000;
+    padding-top: 5px;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+/* Navigasi Rubrik */
+.newspaper-nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    border-bottom: 3px double #000;
+    border-top: 1px solid #000;
+    padding: 8px 0;
+    margin-bottom: 25px;
+    background-color: #e6e1d6;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.newspaper-nav a {
+    color: #000;
+    text-decoration: none;
+}
+
+.newspaper-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Kontainer Utama */
+.newspaper-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Artikel / Kotak Rubrik Koran */
+.newspaper-article {
+    background: #fdfbf7;
+    padding: 20px;
+    border: 1px solid #000;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.85);
+}
+
+/* Judul Artikel dengan Tag Kategori */
+.article-header {
+    border-bottom: 2px solid #000;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.category-tag {
+    background: #000;
+    color: #f2efe9;
+    padding: 2px 6px;
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.article-header h2 {
+    font-size: 18px;
+    text-transform: uppercase;
+    margin: 8px 0 0 0;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.section-desc {
+    font-size: 13px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Kolom Teks Berita Utama */
+.article-body-columns {
+    position: relative;
+}
+
+.profile-box-float {
+    float: left;
+    text-align: center;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border: 1px solid #000;
+    padding: 8px;
+    background: #f2efe9;
+}
+
+.foto {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 1px solid #000;
+    filter: grayscale(100%) contrast(130%); /* Efek cetak koran hitam putih */
+    display: block;
+    margin: 0 auto 5px auto;
+}
+
+.photo-caption {
+    font-size: 10px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.lead-text {
+    font-size: 14px;
+    text-align: justify;
+    margin-top: 0;
+}
+
+.article-body-columns p {
+    font-size: 13px;
+    text-align: justify;
+}
+
+/* Clearfix untuk float foto */
+.article-body-columns::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Grid Keahlian (Kotak Klasifikasi Iklan Baris Koran) */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+@media (min-width: 600px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.card {
+    background: #f2efe9;
+    padding: 10px;
+    text-align: center;
+    border: 1px dashed #000;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Kolom Proyek */
+.project-columns {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+@media (min-width: 768px) {
+    .project-columns {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.project-item {
+    border-left: 3px solid #000;
+    padding-left: 12px;
+}
+
+.project-item h3 {
+    font-size: 14px;
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+}
+
+.project-item p {
+    font-size: 12px;
+    margin: 0;
+    text-align: justify;
+}
+
+/* Kontak & Footer */
+.contact-list {
+    list-style-type: square;
+    padding-left: 20px;
+    font-size: 13px;
+}
+
+.newspaper-footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    border-top: 4px double #000;
+    border-bottom: 2px solid #000;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+a {
+    color: #000;
+    text-decoration: underline;
+}
