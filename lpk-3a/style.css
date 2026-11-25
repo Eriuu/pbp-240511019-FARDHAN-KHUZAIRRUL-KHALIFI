@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  background-color: #A8D5BA;
+  background-image: radial-gradient(#111111 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: #111111;
+  padding: 32px 16px;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 540px;
+  margin: 0 auto;
+  background: #F9F5EB;
+  padding: 28px;
+  border: 2.5px solid #111111;
+  border-radius: 0;
+  box-shadow: 8px 8px 0px #111111;
+}
+
+h1 {
+  font-family: 'Space Mono', monospace;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #111111;
+  background: #F7C948;
+  border: 2px solid #111111;
+  box-shadow: 4px 4px 0px #111111;
+  padding: 12px 16px;
+  margin-bottom: 24px;
+  text-align: left;
+  letter-spacing: -0.5px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px 14px;
+  background: #FFFFFF;
+  color: #111111;
+  border: 2px solid #111111;
+  border-radius: 0;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.95rem;
+  box-shadow: 3px 3px 0px #111111;
+  outline: none;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+input[type="text"]:focus {
+  background: #FFFDF7;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #111111;
+}
+
+button {
+  padding: 12px 18px;
+  background: #111111;
+  color: #FFFFFF;
+  border: 2px solid #111111;
+  border-radius: 0;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 3px 3px 0px #F7C948;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+button:hover {
+  background: #F7C948;
+  color: #111111;
+  box-shadow: 3px 3px 0px #111111;
+  transform: translate(-1px, -1px);
+}
+
+button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #111111;
+}
+
+#stats {
+  display: inline-block;
+  background: #F3B5F3;
+  color: #111111;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  border: 2px solid #111111;
+  box-shadow: 3px 3px 0px #111111;
+  margin-bottom: 18px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #FFFFFF;
+  border: 2px solid #111111;
+  box-shadow: 4px 4px 0px #111111;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+li:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #111111;
+}
+
+/* Custom Checkbox Neobrutalism */
+li input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #111111;
+  background: #FFFFFF;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+  flex-shrink: 0;
+}
+
+li input[type="checkbox"]:checked {
+  background: #A8D5BA;
+}
+
+li input[type="checkbox"]:checked::before {
+  content: "✓";
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 14px;
+  color: #111111;
+}
+
+li.selesai {
+  background: #EAE5D9;
+  box-shadow: 2px 2px 0px #111111;
+}
+
+li.selesai span.teks {
+  text-decoration: line-through;
+  color: #666666;
+}
+
+li span.teks {
+  flex: 1;
+  font-size: 1rem;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+li .hapus {
+  background: #FFFFFF;
+  color: #111111;
+  border: 2px solid #111111;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  box-shadow: 2px 2px 0px #111111;
+}
+
+li .hapus:hover {
+  background: #FF6B6B;
+  color: #111111;
+  box-shadow: 3px 3px 0px #111111;
+}
