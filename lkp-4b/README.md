@@ -48,3 +48,5 @@ curl http://localhost:3000/api/items
 
 ## Keamanan
 `.env` berisi kredensial database dan sudah diabaikan lewat `.gitignore`. Jangan pernah meng-commit file tersebut.
+
+**Luaran:** LKP 4B: REST API terintegrasi MongoDB Atlas dan Mongoose
