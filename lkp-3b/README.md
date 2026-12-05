@@ -31,3 +31,5 @@ src/
 | useState | Lokal: `teks` di `TodoForm`. Global: `todos` di `App` |
 | useEffect + localStorage | `App.jsx`: baca saat awal, simpan saat `todos` berubah |
 | UI & kualitas kode | CSS neobrutalism gaya dashboard, tanpa error console |
+
+**Luaran:** LKP 3B: Konversi To-Do List ke React (komponen, useState, useEffect)
