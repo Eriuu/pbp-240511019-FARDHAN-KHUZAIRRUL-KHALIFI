@@ -35,3 +35,5 @@ curl -X DELETE http://localhost:3000/api/items/2
 
 ## Skenario uji Postman
 1. GET all, 2. GET by ID (valid, lalu ID `99` untuk 404), 3. POST (valid, lalu tanpa `nama` untuk 400), 4. PUT, 5. DELETE.
+
+**Luaran:** LKP 4A: RESTful API CRUD in-memory dengan Express.js + pengujian Thunder Client
